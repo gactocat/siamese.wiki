@@ -32,7 +32,7 @@ webpack のインストール。
 `webpack-dev-middleware` を追加している人もいるけど、web-ack-dev-server が参照していて、それだけで良さそうなので入れない。
 
 ```
-npm install --save-dev webpack webpack-dev-server webpack-hot-middleware style-loader css-loader file-loader
+$ npm install --save-dev webpack webpack-dev-server webpack-hot-middleware style-loader css-loader file-loader
 ```
 
 webpack の設定ファイルを作成する。
@@ -59,7 +59,7 @@ module.exports = {
 
 雛形となるhtml、js、cssを作成する。
 
-#### src/index.html
+**src/index.html**
 ```
 <html>
     <head>
@@ -71,12 +71,14 @@ module.exports = {
 </html>
 ```
 
-```src/index.jsx
+**src/index.jsx**
+```
 require('./main.css');
 document.write('hello.');
 ```
 
-``` src/main.css
+**src/main.css**
+```
 body {
     background: yellow;
 }
