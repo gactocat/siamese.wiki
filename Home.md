@@ -37,7 +37,7 @@ npm install --save-dev webpack webpack-dev-server webpack-hot-middleware style-l
 
 webpack の設定ファイルを作成する。
 
- `webpack.config.js`
+#### webpack.config.js
 ```
 module.exports = {
     entry: {
@@ -59,7 +59,7 @@ module.exports = {
 
 雛形となるhtml、js、cssを作成する。
 
-`src/index.html`
+#### src/index.html
 ```
 <html>
     <head>
